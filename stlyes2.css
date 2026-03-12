@@ -1,0 +1,49 @@
+  .login-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 60vh; /* Ajuste para não ocupar a tela toda se houver mais conteúdo */
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+    }
+
+    form {
+        background: #f9f9f9;
+        padding: 2rem;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        width: 300px;
+        text-align: center;
+    }
+
+    .input-group {
+        text-align: left;
+        margin-bottom: 15px;
+    }
+
+    input {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        box-sizing: border-box; /* Garante que o padding não quebre a largura */
+    }
+
+    button {
+        width: 100%;
+        padding: 10px;
+        background-color: #7bbcb0; /* Tom verde relaxante */
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    button:hover {
+        background-color: #69a398;
+    }
+    p{
+        align-items: center;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }

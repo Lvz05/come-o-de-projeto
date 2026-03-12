@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelpLife</title>
+    <link rel="stylesheet" href="stlyes.css">
+    <link rel="stylesheet" href="stlyes2.css">
+
+</head>
+<body>
+    <header>
+        <div class="futuro_logo">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index2.html">sobre</a></li>
+                    <li><a href="#">contato</a></li>
+                    <li><a href="indexl.html"> login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="login-container">
+        <form id="loginform">
+            <h2>acesse sua conta</h2>
+            <div class="inputgroup">
+                <label for="email"> email</label>
+                <input type="email" id="email" placeholder="seu@email.com" required>
+            </div>
+            <div class="inputgroup">
+                <label for="password">senha:</label>
+                <input type="password" id="password" placeholder="digite sua senha" required>
+            </div>
+        <button type="submit"> entrar</button>
+        <p id="mensagem" style="color:red; margin-top: 10px; "></p>
+        <p>caso não tenha uma conta.</p>
+        <a href="#">clique aqui</a>
+        </form>
+    </div>
+    <script>
+        const loginform= document.getElementById('loginForm');
+        const mensagem= document.getElementById('mensagem');
+        loginform.addEventListener('submit'), function(event){
+            event.defaultPrevented();
+            const email=document.getElementById('email').value;
+            const password=document.getElementById('password').value;
+            if (email=== "lucasalvesvasconcelos92@gmail.com"&& password ===123456){
+                alert('login realizado com sucesso! bem vindo ao Helplife')
+            } else {
+                mensagem.textContent= 'email ou senha incorretos.';
+            }
+        }
+    </script>
+</body>
+</html>
